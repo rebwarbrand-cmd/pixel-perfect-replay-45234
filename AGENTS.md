@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep profile data in public.profiles and privileges in public.user_roles; preferences must never authorise actions.
+- Store profile photos in the private profile-photos bucket under the owner UUID, and display short-lived signed URLs to respect owner/manager access.
+- Use src/components/profile-editor.tsx for both self-service and manager profile edits so validation and cache refresh stay consistent.
+- Keep route metadata helpers client-safe in src/lib/page-meta.ts and shared loading failures in src/components/route-feedback.tsx.

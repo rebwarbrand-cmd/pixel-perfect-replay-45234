@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 export const Route = createFileRoute("/auth")({
-  head: () => ({ meta: [{ title: "تسجيل الدخول | ميزان المخزون" }, { name: "description", content: "ادخل إلى لوحة إدارة المخزون والجرد بحسابك وصلاحياتك." }, { property: "og:title", content: "الدخول إلى ميزان المخزون" }, { property: "og:description", content: "حساب مستقل وصلاحيات واضحة لكل مستخدم." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "تسجيل الدخول | Brand koga" }, { name: "description", content: "ادخل إلى لوحة إدارة المخزون والجرد بحسابك وصلاحياتك." }, { property: "og:title", content: "الدخول إلى Brand koga" }, { property: "og:description", content: "حساب مستقل وصلاحيات واضحة لكل مستخدم." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: AuthPage,
 });
 
@@ -66,7 +66,7 @@ function AuthPage() {
 
   return <main className="grid min-h-screen bg-background lg:grid-cols-[1.05fr_1fr]">
     <section className="auth-pattern relative hidden overflow-hidden p-12 text-sidebar-foreground lg:flex lg:flex-col lg:justify-between">
-      <div className="relative z-10 flex items-center gap-3"><div className="grid size-12 place-items-center rounded-xl bg-accent text-accent-foreground"><Archive className="size-7" /></div><div><div className="font-display text-xl font-bold">ميزان المخزون</div><div className="mt-1 text-xs text-sidebar-muted">نظام المخازن والجرد الكمي</div></div></div>
+      <div className="relative z-10 flex items-center gap-3"><div className="grid size-12 place-items-center rounded-xl bg-accent text-accent-foreground"><Archive className="size-7" /></div><div><div className="font-display text-xl font-bold">Brand koga</div><div className="mt-1 text-xs text-sidebar-muted">نظام المخازن والجرد الكمي</div></div></div>
       <div className="relative z-10 max-w-xl"><p className="mb-5 text-sm font-semibold text-accent">كل كمية لها أثر. وكل قرار له مسؤول.</p><h1 className="font-display text-4xl font-bold leading-[1.6]">مخزونك واضح،<br />وجردك بلا مساحات رمادية.</h1><p className="mt-6 max-w-lg text-base leading-8 text-sidebar-muted">ثلاث لوحات مترابطة لأمين المخزن والمحاسب والمدير، مع مقارنة تلقائية وسجل تدقيق لا يترك تعديلًا دون أثر.</p>
         <div className="mt-10 grid grid-cols-3 gap-3">{[{ icon: ClipboardCheck, text: "جرد ثلاثي" }, { icon: ShieldCheck, text: "صلاحيات دقيقة" }, { icon: CheckCircle2, text: "اعتماد موثّق" }].map((item) => <div key={item.text} className="rounded-xl border border-sidebar-border bg-sidebar-accent/50 p-4"><item.icon className="mb-3 size-5 text-accent" /><span className="text-sm font-medium">{item.text}</span></div>)}</div>
       </div>
@@ -75,7 +75,7 @@ function AuthPage() {
     </section>
     <section className="flex items-center justify-center px-5 py-10 sm:px-10">
       <div className="w-full max-w-md animate-rise">
-        <div className="mb-8 flex items-center gap-3 lg:hidden"><div className="grid size-11 place-items-center rounded-xl bg-primary text-primary-foreground"><Archive className="size-6" /></div><div className="font-display text-lg font-bold">ميزان المخزون</div></div>
+        <div className="mb-8 flex items-center gap-3 lg:hidden"><div className="grid size-11 place-items-center rounded-xl bg-primary text-primary-foreground"><Archive className="size-6" /></div><div className="font-display text-lg font-bold">Brand koga</div></div>
         {confirmation ? <div className="surface-card p-8 text-center"><div className="mx-auto grid size-16 place-items-center rounded-full bg-success text-success-foreground"><Mail className="size-7" /></div><h2 className="mt-6 text-xl font-bold">تحقق من بريدك الإلكتروني</h2><p className="mt-3 text-sm leading-7 text-muted-foreground">أرسلنا رابط التأكيد إلى <strong className="text-foreground">{email}</strong>. افتح الرابط ثم عد لتسجيل الدخول.</p><Button className="mt-6 w-full" onClick={() => { setConfirmation(false); setMode("signin"); }}>العودة لتسجيل الدخول<ArrowLeft className="size-4" /></Button></div> : <>
           <p className="text-sm font-semibold text-primary">{mode === "signup" ? "ابدأ بإدارة مخزنك" : mode === "forgot" ? "استعادة الوصول" : "مرحبًا بعودتك"}</p>
           <h2 className="mt-2 text-2xl font-bold">{mode === "signup" ? "إنشاء حساب جديد" : mode === "forgot" ? "إعادة تعيين كلمة المرور" : "تسجيل الدخول إلى حسابك"}</h2>

@@ -154,6 +154,9 @@
 .animate-rise { animation: rise-in 420ms cubic-bezier(.2,.8,.2,1) both; }
 .animate-rise-delay { animation: rise-in 420ms 90ms cubic-bezier(.2,.8,.2,1) both; }
 
+.compact-tables .data-table td { padding-block: 0.45rem; }
+.compact-tables .data-table th { padding-block: 0.5rem; }
+
 @media print {
   aside, header, .no-print { display: none !important; }
   main { margin: 0 !important; padding: 0 !important; }

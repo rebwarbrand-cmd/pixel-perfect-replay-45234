@@ -18,7 +18,7 @@ export const inviteUser = createServerFn({ method: "POST" })
     const origin = new URL(data.origin);
     if (origin.origin !== data.origin || !["https:", "http:"].includes(origin.protocol)) throw new Error("عنوان العودة غير صالح");
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { data: invited, error } = await supabaseAdmin.auth.inviteUserByEmail(data.email, { data: { full_name: data.fullName }, redirectTo: data.origin });
+    const { data: invited, error } = await supabaseAdmin.auth.admin.inviteUserByEmail(data.email, { data: { full_name: data.fullName }, redirectTo: data.origin });
     if (error) throw new Error(error.message);
     if (!invited.user) throw new Error("تعذر إنشاء الدعوة");
     const { error: roleError } = await supabaseAdmin.from("user_roles").upsert({ user_id: invited.user.id, role: data.role }, { onConflict: "user_id" });

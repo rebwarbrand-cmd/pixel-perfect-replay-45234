@@ -21,8 +21,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" }, { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ميزان المخزون" }, { name: "description", content: "نظام عربي لإدارة كميات المخازن والجرد والرقابة." },
-      { property: "og:title", content: "ميزان المخزون" }, { property: "og:description", content: "إدارة كميات المخازن والجرد الثلاثي والرقابة." }, { property: "og:type", content: "website" },
+      { title: "Brand koga" }, { name: "description", content: "نظام عربي لإدارة كميات المخازن والجرد والرقابة." },
+      { property: "og:title", content: "Brand koga" }, { property: "og:description", content: "إدارة كميات المخازن والجرد الثلاثي والرقابة." }, { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

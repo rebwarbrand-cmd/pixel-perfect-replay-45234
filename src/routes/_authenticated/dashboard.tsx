@@ -8,7 +8,7 @@ import { LoadingState, ErrorState, Badge } from "@/components/ui/feedback";
 import { Button } from "@/components/ui/button";
 import { MovementDialog, CountRequestDialog } from "@/components/inventory-forms";
 
-export const Route = createFileRoute("/_authenticated/dashboard")({ head: () => ({ meta: [{ title: "لوحة المتابعة | ميزان المخزون" }, { name: "description", content: "ملخص مباشر للكميات والحركات وطلبات الجرد والفروقات." }, { property: "og:title", content: "لوحة متابعة المخزون" }, { property: "og:description", content: "الكميات والتنبيهات ودورة الجرد في شاشة واحدة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: Dashboard });
+export const Route = createFileRoute("/_authenticated/dashboard")({ head: () => ({ meta: [{ title: "لوحة المتابعة | Brand koga" }, { name: "description", content: "ملخص مباشر للكميات والحركات وطلبات الجرد والفروقات." }, { property: "og:title", content: "لوحة متابعة المخزون" }, { property: "og:description", content: "الكميات والتنبيهات ودورة الجرد في شاشة واحدة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: Dashboard });
 
 function Dashboard() {
   const user = useCurrentUser();

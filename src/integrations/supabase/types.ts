@@ -248,20 +248,32 @@ export type Database = {
       }
       profiles: {
         Row: {
+          avatar_path: string | null
+          compact_tables: boolean
           created_at: string
           full_name: string
           id: string
+          show_help: boolean
+          username: string | null
         }
         ComputedFields: never
         Insert: {
+          avatar_path?: string | null
+          compact_tables?: boolean
           created_at?: string
           full_name?: string
           id: string
+          show_help?: boolean
+          username?: string | null
         }
         Update: {
+          avatar_path?: string | null
+          compact_tables?: boolean
           created_at?: string
           full_name?: string
           id?: string
+          show_help?: boolean
+          username?: string | null
         }
         Relationships: []
       }

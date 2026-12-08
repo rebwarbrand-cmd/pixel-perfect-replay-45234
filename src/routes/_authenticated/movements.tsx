@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Select } from "@/components/ui/input";
 import { MovementDialog } from "@/components/inventory-forms";
 
-export const Route = createFileRoute("/_authenticated/movements")({ head: () => ({ meta: [{ title: "سجل الحركات | ميزان المخزون" }, { name: "description", content: "حركات الإدخال والإخراج والتالف والمفقود والتسويات مع المسؤول والوقت." }, { property: "og:title", content: "سجل حركات المخزون" }, { property: "og:description", content: "سجل كمي غير قابل للحذف لكل عمليات المخزن." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: MovementsPage });
+export const Route = createFileRoute("/_authenticated/movements")({ head: () => ({ meta: [{ title: "سجل الحركات | Brand koga" }, { name: "description", content: "حركات الإدخال والإخراج والتالف والمفقود والتسويات مع المسؤول والوقت." }, { property: "og:title", content: "سجل حركات المخزون" }, { property: "og:description", content: "سجل كمي غير قابل للحذف لكل عمليات المخزن." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: MovementsPage });
 
 function MovementsPage() {
   const { role } = useCurrentUser();

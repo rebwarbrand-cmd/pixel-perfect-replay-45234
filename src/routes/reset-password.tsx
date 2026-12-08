@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 export const Route = createFileRoute("/reset-password")({
-  head: () => ({ meta: [{ title: "كلمة مرور جديدة | ميزان المخزون" }, { name: "description", content: "تعيين كلمة مرور جديدة لحساب ميزان المخزون." }, { property: "og:title", content: "إعادة تعيين كلمة المرور" }, { property: "og:description", content: "استعادة آمنة للوصول إلى حسابك." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "كلمة مرور جديدة | Brand koga" }, { name: "description", content: "تعيين كلمة مرور جديدة لحساب Brand koga." }, { property: "og:title", content: "إعادة تعيين كلمة المرور" }, { property: "og:description", content: "استعادة آمنة للوصول إلى حسابك." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: ResetPassword,
 });
 
